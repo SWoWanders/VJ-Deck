@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.vjdeck",
+  "appName": "VJDECK",
+  "webDir": "www",
+  "backgroundColor": "#0A0A0F",
+  "android": {
+    "allowMixedContent": false
+  }
+}
